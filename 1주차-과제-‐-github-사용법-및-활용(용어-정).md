@@ -16,7 +16,7 @@
 ## 1.4. 깃허브의 프로세스
 * `git add`, `git commit`, `git push`
 
-##1.5. 깃허브 단축키
+## 1.5. 깃허브 단축키
 
 
 1. **`Ctrl + Enter` (Windows/Linux) / `Cmd + Enter` (Mac)**  
