@@ -41,11 +41,11 @@
 * `pull` : 다른 사용자 원격 저장소 업데이트 파일을 내 저장소 상태와 동일하게 만드는 명령어이다.
 
 ## 1.4. 깃허브의 프로세스
-파일 추가 → git add .
+1. 파일 추가 → git add .
 
-변경 사항 저장 (커밋) → git commit -m "메시지"
+2. 변경 사항 저장 (커밋) → git commit -m "메시지"
 
-원격 저장소로 푸시 → git push origin main
+3. 원격 저장소로 푸시 → git push origin main
 
 ## 1.5. 깃허브 단축키
 
